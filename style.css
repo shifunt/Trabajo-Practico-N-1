@@ -22,13 +22,19 @@ main {
   padding: 20px;
 }
 
-
-main img {
+.img-uno {
   display: inline-block;
-  margin: 5px;
-  max-width: 200px; 
+  margin-right: 10px; 
+  max-width: 200px;
+  height: auto;
 }
 
+  .img-dos {
+  display: inline-block;
+  margin-left: 10px; 
+  max-width: 200px;
+  height: auto;
+  }
 /*Style para Receta.html*/
 
 body {
